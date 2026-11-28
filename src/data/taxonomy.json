@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-11-27T15:13:18.566705+00:00",
-  "totalPapers": 70,
+  "lastUpdated": "2026-11-28T14:18:16.641046+00:00",
+  "totalPapers": 71,
   "categories": {
     "การแปรรูปและหมัก (Processing & Fermentation)": 18,
-    "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 15,
+    "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
     "การสกัดและการชง (Brewing & Extraction)": 18
   },
@@ -38,7 +38,7 @@
     },
     {
       "year": 2019,
-      "count": 4
+      "count": 5
     },
     {
       "year": 2018,
@@ -88,19 +88,19 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 69
+      "count": 70
     },
     {
       "name": "RoastingChemistry",
-      "count": 61
+      "count": 62
     },
     {
       "name": "Extraction",
-      "count": 58
+      "count": 59
     },
     {
       "name": "SensoryScience",
-      "count": 57
+      "count": 58
     },
     {
       "name": "CoffeeBody",
@@ -108,7 +108,7 @@
     },
     {
       "name": "Phenolics",
-      "count": 32
+      "count": 33
     },
     {
       "name": "KineticModeling",
@@ -120,11 +120,11 @@
     },
     {
       "name": "SucrosePyrolysis",
-      "count": 23
+      "count": 24
     },
     {
       "name": "WaterChemistry",
-      "count": 22
+      "count": 23
     },
     {
       "name": "FT-ICR-MS",
@@ -144,7 +144,7 @@
     },
     {
       "name": "Astringency",
-      "count": 11
+      "count": 12
     },
     {
       "name": "5-HMF",
