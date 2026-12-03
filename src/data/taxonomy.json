@@ -1,7 +1,8 @@
 {
-  "lastUpdated": "2026-12-01T23:58:20.940099+00:00",
-  "totalPapers": 72,
+  "lastUpdated": "2026-12-03T05:11:36.863078+00:00",
+  "totalPapers": 74,
   "categories": {
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 2,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -10,7 +11,7 @@
   "years": [
     {
       "year": 2026,
-      "count": 2
+      "count": 3
     },
     {
       "year": 2025,
@@ -38,7 +39,7 @@
     },
     {
       "year": 2019,
-      "count": 5
+      "count": 6
     },
     {
       "year": 2018,
@@ -88,7 +89,7 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 71
+      "count": 73
     },
     {
       "name": "RoastingChemistry",
@@ -96,19 +97,19 @@
     },
     {
       "name": "SensoryScience",
-      "count": 59
+      "count": 61
     },
     {
       "name": "Extraction",
-      "count": 59
+      "count": 61
     },
     {
       "name": "CoffeeBody",
-      "count": 34
+      "count": 35
     },
     {
       "name": "Phenolics",
-      "count": 33
+      "count": 34
     },
     {
       "name": "KineticModeling",
@@ -116,11 +117,11 @@
     },
     {
       "name": "WaterChemistry",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Q-Grader",
-      "count": 25
+      "count": 26
     },
     {
       "name": "SucrosePyrolysis",
@@ -128,7 +129,7 @@
     },
     {
       "name": "Fermentation",
-      "count": 22
+      "count": 23
     },
     {
       "name": "FT-ICR-MS",
@@ -140,7 +141,7 @@
     },
     {
       "name": "GrindingPhysics",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Astringency",
@@ -148,7 +149,7 @@
     },
     {
       "name": "5-HMF",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Melanoidins",
