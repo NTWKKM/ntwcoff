@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T05:11:36.863078+00:00",
-  "totalPapers": 74,
+  "lastUpdated": "2026-12-04T06:03:01.184474+00:00",
+  "totalPapers": 75,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 2,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 3,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -51,7 +51,7 @@
     },
     {
       "year": 2016,
-      "count": 2
+      "count": 3
     },
     {
       "year": 2015,
@@ -89,31 +89,31 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 73
+      "count": 74
     },
     {
       "name": "RoastingChemistry",
-      "count": 62
+      "count": 63
     },
     {
       "name": "SensoryScience",
-      "count": 61
+      "count": 62
     },
     {
       "name": "Extraction",
-      "count": 61
+      "count": 62
     },
     {
       "name": "CoffeeBody",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Phenolics",
-      "count": 34
+      "count": 35
     },
     {
       "name": "KineticModeling",
-      "count": 28
+      "count": 29
     },
     {
       "name": "WaterChemistry",
@@ -125,23 +125,23 @@
     },
     {
       "name": "SucrosePyrolysis",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Fermentation",
       "count": 23
     },
     {
+      "name": "MaillardReaction",
+      "count": 21
+    },
+    {
       "name": "FT-ICR-MS",
       "count": 21
     },
     {
-      "name": "MaillardReaction",
-      "count": 20
-    },
-    {
       "name": "GrindingPhysics",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Astringency",
@@ -149,7 +149,7 @@
     },
     {
       "name": "5-HMF",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Melanoidins",
