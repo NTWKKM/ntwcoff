@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-05T14:28:27.027604+00:00",
-  "totalPapers": 76,
+  "lastUpdated": "2026-12-06T14:29:36.975893+00:00",
+  "totalPapers": 77,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 4,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 5,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -23,7 +23,7 @@
     },
     {
       "year": 2023,
-      "count": 5
+      "count": 6
     },
     {
       "year": 2022,
@@ -89,15 +89,15 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 75
+      "count": 76
     },
     {
       "name": "RoastingChemistry",
-      "count": 64
+      "count": 65
     },
     {
       "name": "SensoryScience",
-      "count": 63
+      "count": 64
     },
     {
       "name": "Extraction",
@@ -117,19 +117,19 @@
     },
     {
       "name": "Q-Grader",
-      "count": 27
+      "count": 28
     },
     {
       "name": "WaterChemistry",
       "count": 27
     },
     {
-      "name": "SucrosePyrolysis",
+      "name": "Fermentation",
       "count": 25
     },
     {
-      "name": "Fermentation",
-      "count": 24
+      "name": "SucrosePyrolysis",
+      "count": 25
     },
     {
       "name": "MaillardReaction",
@@ -149,7 +149,7 @@
     },
     {
       "name": "5-HMF",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Melanoidins",
