@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-06T14:29:36.975893+00:00",
-  "totalPapers": 77,
+  "lastUpdated": "2026-12-07T17:11:34.963842+00:00",
+  "totalPapers": 78,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 5,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 6,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -19,7 +19,7 @@
     },
     {
       "year": 2024,
-      "count": 9
+      "count": 10
     },
     {
       "year": 2023,
@@ -89,11 +89,11 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 76
+      "count": 77
     },
     {
       "name": "RoastingChemistry",
-      "count": 65
+      "count": 66
     },
     {
       "name": "SensoryScience",
@@ -101,7 +101,7 @@
     },
     {
       "name": "Extraction",
-      "count": 63
+      "count": 64
     },
     {
       "name": "CoffeeBody",
@@ -132,15 +132,15 @@
       "count": 25
     },
     {
+      "name": "GrindingPhysics",
+      "count": 22
+    },
+    {
       "name": "MaillardReaction",
       "count": 21
     },
     {
       "name": "FT-ICR-MS",
-      "count": 21
-    },
-    {
-      "name": "GrindingPhysics",
       "count": 21
     },
     {
