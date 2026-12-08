@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-07T17:11:34.963842+00:00",
-  "totalPapers": 78,
+  "lastUpdated": "2026-12-08T16:50:55.929895+00:00",
+  "totalPapers": 79,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 6,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 7,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -15,7 +15,7 @@
     },
     {
       "year": 2025,
-      "count": 7
+      "count": 8
     },
     {
       "year": 2024,
@@ -89,15 +89,15 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 77
+      "count": 78
     },
     {
       "name": "RoastingChemistry",
-      "count": 66
+      "count": 67
     },
     {
       "name": "SensoryScience",
-      "count": 64
+      "count": 65
     },
     {
       "name": "Extraction",
@@ -109,35 +109,35 @@
     },
     {
       "name": "Phenolics",
-      "count": 35
+      "count": 36
+    },
+    {
+      "name": "Q-Grader",
+      "count": 29
     },
     {
       "name": "KineticModeling",
       "count": 29
     },
     {
-      "name": "Q-Grader",
-      "count": 28
-    },
-    {
       "name": "WaterChemistry",
       "count": 27
+    },
+    {
+      "name": "SucrosePyrolysis",
+      "count": 26
     },
     {
       "name": "Fermentation",
       "count": 25
     },
     {
-      "name": "SucrosePyrolysis",
-      "count": 25
+      "name": "MaillardReaction",
+      "count": 22
     },
     {
       "name": "GrindingPhysics",
       "count": 22
-    },
-    {
-      "name": "MaillardReaction",
-      "count": 21
     },
     {
       "name": "FT-ICR-MS",
@@ -153,19 +153,19 @@
     },
     {
       "name": "Melanoidins",
-      "count": 6
+      "count": 7
     },
     {
       "name": "FoodSafety",
       "count": 5
     },
     {
-      "name": "Tribology",
+      "name": "Acrylamide",
       "count": 3
     },
     {
-      "name": "Acrylamide",
-      "count": 2
+      "name": "Tribology",
+      "count": 3
     }
   ]
 }
