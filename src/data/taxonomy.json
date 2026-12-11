@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-10T20:58:29.767462+00:00",
-  "totalPapers": 81,
+  "lastUpdated": "2026-12-11T22:04:30.380036+00:00",
+  "totalPapers": 82,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 9,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 10,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -23,7 +23,7 @@
     },
     {
       "year": 2023,
-      "count": 6
+      "count": 7
     },
     {
       "year": 2022,
@@ -89,19 +89,19 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 80
+      "count": 81
     },
     {
       "name": "RoastingChemistry",
-      "count": 69
+      "count": 70
     },
     {
       "name": "SensoryScience",
-      "count": 67
+      "count": 68
     },
     {
       "name": "Extraction",
-      "count": 65
+      "count": 66
     },
     {
       "name": "CoffeeBody",
@@ -109,7 +109,7 @@
     },
     {
       "name": "Phenolics",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Q-Grader",
@@ -124,28 +124,28 @@
       "count": 28
     },
     {
+      "name": "Fermentation",
+      "count": 27
+    },
+    {
       "name": "WaterChemistry",
       "count": 27
     },
     {
-      "name": "Fermentation",
-      "count": 26
-    },
-    {
       "name": "MaillardReaction",
-      "count": 23
+      "count": 24
     },
     {
       "name": "GrindingPhysics",
-      "count": 22
+      "count": 23
     },
     {
       "name": "FT-ICR-MS",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Astringency",
-      "count": 14
+      "count": 15
     },
     {
       "name": "5-HMF",
@@ -157,11 +157,11 @@
     },
     {
       "name": "FoodSafety",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Acrylamide",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Tribology",
