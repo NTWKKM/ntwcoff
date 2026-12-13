@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-12T20:51:22.340397+00:00",
-  "totalPapers": 83,
+  "lastUpdated": "2026-12-13T20:01:20.421733+00:00",
+  "totalPapers": 84,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 11,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 12,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -39,7 +39,7 @@
     },
     {
       "year": 2019,
-      "count": 6
+      "count": 7
     },
     {
       "year": 2018,
@@ -89,27 +89,27 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 82
+      "count": 83
     },
     {
       "name": "RoastingChemistry",
-      "count": 71
+      "count": 72
     },
     {
       "name": "SensoryScience",
-      "count": 69
+      "count": 70
     },
     {
       "name": "Extraction",
-      "count": 66
+      "count": 67
     },
     {
       "name": "CoffeeBody",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Phenolics",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Q-Grader",
@@ -145,11 +145,11 @@
     },
     {
       "name": "Astringency",
-      "count": 15
+      "count": 16
     },
     {
       "name": "5-HMF",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Melanoidins",
