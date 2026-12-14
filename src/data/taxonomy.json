@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-13T20:01:20.421733+00:00",
-  "totalPapers": 84,
+  "lastUpdated": "2026-12-14T22:52:34.829108+00:00",
+  "totalPapers": 85,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 12,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 13,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -15,7 +15,7 @@
     },
     {
       "year": 2025,
-      "count": 8
+      "count": 9
     },
     {
       "year": 2024,
@@ -89,15 +89,15 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 83
+      "count": 84
     },
     {
       "name": "RoastingChemistry",
-      "count": 72
+      "count": 73
     },
     {
       "name": "SensoryScience",
-      "count": 70
+      "count": 71
     },
     {
       "name": "Extraction",
@@ -105,15 +105,15 @@
     },
     {
       "name": "CoffeeBody",
-      "count": 40
+      "count": 41
     },
     {
       "name": "Phenolics",
-      "count": 40
+      "count": 41
     },
     {
       "name": "Q-Grader",
-      "count": 31
+      "count": 32
     },
     {
       "name": "SucrosePyrolysis",
@@ -125,7 +125,7 @@
     },
     {
       "name": "Fermentation",
-      "count": 27
+      "count": 28
     },
     {
       "name": "WaterChemistry",
