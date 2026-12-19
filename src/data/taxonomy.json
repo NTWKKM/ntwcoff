@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-18T11:26:08.842664+00:00",
-  "totalPapers": 89,
+  "lastUpdated": "2026-12-19T10:51:06.154655+00:00",
+  "totalPapers": 90,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 17,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 18,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -15,7 +15,7 @@
     },
     {
       "year": 2025,
-      "count": 9
+      "count": 10
     },
     {
       "year": 2024,
@@ -89,11 +89,11 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 88
+      "count": 89
     },
     {
       "name": "RoastingChemistry",
-      "count": 77
+      "count": 78
     },
     {
       "name": "SensoryScience",
@@ -101,11 +101,11 @@
     },
     {
       "name": "Extraction",
-      "count": 68
+      "count": 69
     },
     {
       "name": "Phenolics",
-      "count": 44
+      "count": 45
     },
     {
       "name": "CoffeeBody",
@@ -129,7 +129,7 @@
     },
     {
       "name": "MaillardReaction",
-      "count": 28
+      "count": 29
     },
     {
       "name": "WaterChemistry",
@@ -137,7 +137,7 @@
     },
     {
       "name": "GrindingPhysics",
-      "count": 24
+      "count": 25
     },
     {
       "name": "FT-ICR-MS",
@@ -153,11 +153,11 @@
     },
     {
       "name": "Melanoidins",
-      "count": 8
+      "count": 9
     },
     {
       "name": "FoodSafety",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Acrylamide",
