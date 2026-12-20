@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-19T10:51:06.154655+00:00",
-  "totalPapers": 90,
+  "lastUpdated": "2026-12-20T10:54:41.797412+00:00",
+  "totalPapers": 91,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 18,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 19,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -11,7 +11,7 @@
   "years": [
     {
       "year": 2026,
-      "count": 6
+      "count": 7
     },
     {
       "year": 2025,
@@ -89,27 +89,27 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 89
+      "count": 90
     },
     {
       "name": "RoastingChemistry",
-      "count": 78
+      "count": 79
     },
     {
       "name": "SensoryScience",
-      "count": 75
+      "count": 76
     },
     {
       "name": "Extraction",
-      "count": 69
+      "count": 70
     },
     {
       "name": "Phenolics",
-      "count": 45
+      "count": 46
     },
     {
       "name": "CoffeeBody",
-      "count": 43
+      "count": 44
     },
     {
       "name": "Q-Grader",
@@ -120,6 +120,10 @@
       "count": 31
     },
     {
+      "name": "MaillardReaction",
+      "count": 30
+    },
+    {
       "name": "Fermentation",
       "count": 30
     },
@@ -128,12 +132,8 @@
       "count": 30
     },
     {
-      "name": "MaillardReaction",
-      "count": 29
-    },
-    {
       "name": "WaterChemistry",
-      "count": 27
+      "count": 28
     },
     {
       "name": "GrindingPhysics",
@@ -141,7 +141,7 @@
     },
     {
       "name": "FT-ICR-MS",
-      "count": 22
+      "count": 23
     },
     {
       "name": "5-HMF",
@@ -153,7 +153,7 @@
     },
     {
       "name": "Melanoidins",
-      "count": 9
+      "count": 10
     },
     {
       "name": "FoodSafety",
@@ -161,7 +161,7 @@
     },
     {
       "name": "Acrylamide",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Tribology",
