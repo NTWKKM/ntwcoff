@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-20T10:54:41.797412+00:00",
-  "totalPapers": 91,
+  "lastUpdated": "2026-12-21T13:10:48.272189+00:00",
+  "totalPapers": 92,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 19,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 20,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -27,7 +27,7 @@
     },
     {
       "year": 2022,
-      "count": 3
+      "count": 4
     },
     {
       "year": 2021,
@@ -89,19 +89,19 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 90
+      "count": 91
     },
     {
       "name": "RoastingChemistry",
-      "count": 79
+      "count": 80
     },
     {
       "name": "SensoryScience",
-      "count": 76
+      "count": 77
     },
     {
       "name": "Extraction",
-      "count": 70
+      "count": 71
     },
     {
       "name": "Phenolics",
