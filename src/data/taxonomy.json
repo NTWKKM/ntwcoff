@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-23T12:26:13.789126+00:00",
-  "totalPapers": 94,
+  "lastUpdated": "2026-12-24T12:35:11.466558+00:00",
+  "totalPapers": 95,
   "categories": {
-    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 22,
+    "วิทยาศาสตร์กาแฟทั่วไป (General Coffee Science)": 23,
     "การแปรรูปและหมัก (Processing & Fermentation)": 19,
     "กลิ่นรสและประสาทสัมผัส (Sensory & Flavor)": 16,
     "เคมีและฟิสิกส์การคั่ว (Roasting Science)": 19,
@@ -89,31 +89,31 @@
   "tags": [
     {
       "name": "SpecialtyCoffee",
-      "count": 93
+      "count": 94
     },
     {
       "name": "RoastingChemistry",
-      "count": 81
+      "count": 82
     },
     {
       "name": "SensoryScience",
-      "count": 79
+      "count": 80
     },
     {
       "name": "Extraction",
-      "count": 72
+      "count": 73
     },
     {
       "name": "Phenolics",
-      "count": 47
+      "count": 48
     },
     {
       "name": "CoffeeBody",
-      "count": 46
+      "count": 47
     },
     {
       "name": "Q-Grader",
-      "count": 35
+      "count": 36
     },
     {
       "name": "SucrosePyrolysis",
@@ -133,15 +133,15 @@
     },
     {
       "name": "WaterChemistry",
-      "count": 29
+      "count": 30
     },
     {
       "name": "GrindingPhysics",
-      "count": 26
+      "count": 27
     },
     {
       "name": "FT-ICR-MS",
-      "count": 24
+      "count": 25
     },
     {
       "name": "5-HMF",
